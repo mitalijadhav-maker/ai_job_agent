@@ -1,0 +1,57 @@
+{
+  "personal": {
+    "name": "Mitali jadhav",
+    "email": "mitali@email.com",
+    "phone": "+91 98765 43210",
+    "location": "Mumbai, India",
+    "linkedin": null,
+    "github": null,
+    "portfolio": null
+  },
+  "summary": "Certified Project Manager with 5+ years experience in IT and product delivery. Strong background in agile methodologies, stakeholder management, and cross-functional team leadership.",
+  "current_title": "Project Manager",
+  "years_of_experience": 5,
+  "skills": {
+    "technical": ["Project Planning", "Agile", "Scrum", "JIRA", "MS Project", "Risk Management"],
+    "soft": ["Leadership", "Communication", "Stakeholder Management", "Negotiation"],
+    "tools": ["JIRA", "Confluence", "MS Project", "Slack", "Trello"],
+    "languages": ["English", "Hindi", "Marathi"]
+  },
+  "experience": [
+    {
+      "company": "TCS",
+      "title": "Project Manager",
+      "location": "Mumbai, India",
+      "start_date": "Jan 2021",
+      "end_date": "Present",
+      "duration_months": 36,
+      "description": "Leading cross-functional teams to deliver enterprise IT projects on time and within budget.",
+      "achievements": ["Delivered 3 major projects saving 20% cost", "Managed team of 15 engineers"],
+      "technologies": ["JIRA", "Agile", "AWS"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Mumbai",
+      "degree": "Bachelor of Engineering",
+      "field": "Computer Science",
+      "graduation_year": 2018,
+      "gpa": null
+    }
+  ],
+  "certifications": [
+    {
+      "name": "PMP",
+      "issuer": "PMI",
+      "year": 2021
+    }
+  ],
+  "keywords": ["Project Manager", "PMP", "Agile", "Scrum", "JIRA", "IT Delivery", "Stakeholder Management"],
+  "job_preferences": {
+    "preferred_roles": ["Project Manager", "Program Manager", "Delivery Manager"],
+    "preferred_industries": ["IT", "Consulting", "Fintech"],
+    "seniority_level": "Senior",
+    "work_type": "Full-time",
+    "open_to_remote": true
+  }
+}
